@@ -1,0 +1,12 @@
+tensorflow==2.15.0
+keras
+pandas
+nltk
+tqdm
+scikit-learn
+matplotlib
+seaborn
+prettytable
+pyqt5
+pycm
+numpy
